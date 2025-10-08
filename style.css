@@ -1,0 +1,80 @@
+/* 
+Nama: Sakhwa Raflisa Maulidiwan 
+NIM: 2404735
+Kelas: 3B (di SPOT 3A)*/
+
+body{
+    color: black;
+    background-color: whitesmoke
+}
+
+#header{
+    background-color: rgb(16, 29, 58);
+    padding: 5px 10px;
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.teori{
+    text-align: center;
+    width: 700px;
+}
+
+.metode{
+    background-color: rgb(136, 166, 174);
+    padding: 5px 15px;
+    flex-basis: 30%;
+    margin: 15px;
+    box-shadow: 0 5px 10px  rgb(16, 29, 58);
+}
+
+h1{
+    font-family: Poppins;
+    color: white;
+}
+
+h2{
+    font-family: Poppins;
+    color: rgb(5, 18, 45);
+    text-align: center;
+}
+
+h3{
+    font-family: Poppins;
+    color: white;
+}
+
+.kartu-aktivitas p{
+    text-align: center;
+}
+
+.git{
+    display: flex;
+    font-family: Poppins;
+    color: white;
+    background-color:rgb(16, 29, 58);
+    padding: 5px 15px;
+    flex-basis: 30%;
+    margin: 15px;
+    box-shadow: 0 5px 10px  black;
+}
+
+.git h2{
+    color:  rgb(5, 18, 45);
+    align-self: center;
+    padding: 5px 10px;
+    background-color: whitesmoke;
+}
+
+.git p{
+    text-align: left;
+    width: 700px;
+    padding: 5px 10px;
+    align-self: center;
+}
